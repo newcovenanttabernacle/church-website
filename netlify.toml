@@ -1,0 +1,4 @@
+# Netlify reads this file on every deploy.
+# The website lives in the /site folder; there is no build step.
+[build]
+  publish = "site"
